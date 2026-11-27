@@ -1,0 +1,5 @@
+SELECT PRODUCT_ID,
+       DESCRIPTION,
+       PRICE,
+       round(PRICE * 1.07, 2) AS TAXED_PRICE
+  FROM PRODUCT;
