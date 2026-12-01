@@ -1,0 +1,8 @@
+/* Agora o meteorologista quer encontrar:
+   - Registros em que a temperatura seja inferior a 32.
+   - OU registros em que a velocidade do vento seja superior a 20.
+   Basta que uma das condições seja verdadeira para o registro aparecer. */
+SELECT *
+  FROM station_data
+ WHERE temperature < 32 OR
+       wind_speed > 20;

@@ -1,0 +1,7 @@
+/* -sua missão:
+   - Mostrar todas as colunas (*).
+   - Buscar na tabela station_data.
+   - Retornar somente os registros cujo year seja igual a 2000. */
+SELECT *
+  FROM station_data
+ WHERE year = 2000;
