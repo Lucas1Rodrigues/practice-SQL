@@ -1,0 +1,5 @@
+select year, month,
+sum(case when tornado = 1 then precipitation else 0 end) as tornado_precipitation,
+sum(case when tornado = 0 then precipitation else 0 end) non_tornado_precipitation
+from station_data
+group by year, month
