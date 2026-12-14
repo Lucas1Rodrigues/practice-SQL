@@ -1,0 +1,7 @@
+/*AND, OR e filtros
+
+Na tabela Track, encontre músicas que:
+- Custam mais de 1 dólar.
+- Possuem duração superior a 300.000 milissegundos.*/
+select * from track
+where unitPrice > 1 and milliseconds > 300000

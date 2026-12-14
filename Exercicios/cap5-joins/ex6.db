@@ -1,0 +1,12 @@
+/*GROUP BY e HAVING
+
+Na tabela Invoice, encontre os clientes que possuem mais de 7 faturas.
+
+Mostre:
+- CustomerId
+- Quantidade de faturas.
+Use GROUP BY e HAVING.*/
+select customerid, count(*) as quantidade_faturas
+from invoice
+group by customerid
+having count(*) > 7

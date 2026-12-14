@@ -1,0 +1,13 @@
+/*Queremos listar as faturas e identificar a qual cliente cada uma pertence.
+
+Use as tabelas Customer e Invoice.
+
+Mostre:
+- Customer.FirstName
+- Customer.LastName
+- Invoice.InvoiceDate
+- Invoice.Total
+Relacione as tabelas pelo campo CustomerId.*/
+select customer.firstname, customer.lastname,invoice.InvoiceDate, invoice.total from invoice
+inner join customer
+on customer.CustomerId = invoice.CustomerId

@@ -1,0 +1,11 @@
+/* Exercício 4 — COUNT, AVG, MAX e MIN
+   
+   Na tabela Track, descubra:
+   - Quantas músicas existem.
+   - Qual é o preço médio.
+   - Qual é o maior preço.
+   - Qual é o menor preço. */
+SELECT count(name) AS Qtd_musicas,
+       avg(unitPrice) AS preco_medio,
+       min(unitprice) AS menor_valor
+       from track;

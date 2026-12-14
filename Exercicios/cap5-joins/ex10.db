@@ -1,0 +1,24 @@
+/*Exercício 10 — JOIN + GROUP BY + agregações
+Queremos descobrir quanto cada cliente gastou e quantas músicas comprou.
+
+Use as tabelas:
+- Customer
+- Invoice
+- InvoiceLine
+Mostre:
+1. Nome e sobrenome do cliente.
+2. Quantidade total de músicas compradas (Quantity).
+3. Valor total gasto (Invoice.Total).
+Agrupe por cliente e ordene pelo valor gasto em ordem decrescente.
+
+Dica: você precisará de dois INNER JOIN, SUM() e GROUP BY.
+
+Tente montar a consulta!*/
+select customer.FirstName, customer.LastName, sum(invoiceline.Quantity) as qtd_total, sum(invoice.total) as total_gasto
+from invoice
+inner join customer
+on customer.CustomerId = invoice.CustomerId
+inner join invoiceline
+on invoice.InvoiceId = invoiceline.InvoiceId
+group by customer.CustomerId
+order by total_gasto DESC

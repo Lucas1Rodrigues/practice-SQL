@@ -1,0 +1,17 @@
+/*JOIN com três tabelas
+Agora vamos relacionar três tabelas:
+- Invoice: dados das faturas.
+- InvoiceLine: itens de cada fatura.
+- Track: músicas compradas.
+Queremos mostrar:
+- Invoice.InvoiceId
+- Track.Name
+- InvoiceLine.UnitPrice
+- InvoiceLine.Quantity
+Desafio: faça os dois INNER JOIN, usando as chaves que relacionam essas tabelas.*/
+select invoice.InvoiceId, track.name, invoiceline.UnitPrice, invoiceline.Quantity
+from invoice
+inner join invoiceline
+on invoice.invoiceid = invoiceline.InvoiceId
+inner join track
+on invoiceline.TrackId = track.TrackId

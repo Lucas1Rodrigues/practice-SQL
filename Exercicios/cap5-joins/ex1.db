@@ -1,0 +1,12 @@
+/* Exercício 1 — SELECT e ORDER BY
+   
+   Na tabela Track, mostre:
+   - Nome da música (Name).
+   - Compositor (Composer).
+   - Preço (UnitPrice).
+   Ordene pelo preço do mais caro para o mais barato. */
+SELECT name,
+       composer,
+       unitprice
+  FROM track
+ ORDER BY unitprice DESC;

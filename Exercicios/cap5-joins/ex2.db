@@ -1,0 +1,16 @@
+/* WHERE
+   
+   Na tabela Customer, encontre todos os clientes que moram no Brasil (Country).
+   
+   Mostre:
+   - FirstName
+   - LastName
+   - City
+   - Country */
+SELECT firstname,
+       lastname,
+       city,
+       country
+  FROM customer
+  where country = 'Brazil'
+ 

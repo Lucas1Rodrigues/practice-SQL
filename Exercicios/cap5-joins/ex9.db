@@ -1,0 +1,17 @@
+/*JOIN com três tabelas
+Agora vamos relacionar:
+- Track
+- Album
+- Artist
+Queremos mostrar:
+1. Nome da música (Track.Name)
+2. Nome do álbum (Album.Title)
+3. Nome do artista (Artist.Name)
+E ordenar pelo nome do artista em ordem alfabética.*/
+select track.name, album.title, artist.name 
+from track
+inner join album
+on album.AlbumId = track.AlbumId
+inner join artist
+on artist.ArtistId = album.ArtistId
+order by artist.Name

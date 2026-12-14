@@ -1,0 +1,11 @@
+/* GROUP BY
+   
+   Na tabela Invoice, descubra quanto cada cliente gastou no total.
+   
+   Mostre:
+   - CustomerId
+   - Soma de Total */
+SELECT customerid,
+       total
+  FROM invoice
+ GROUP BY customerid;
