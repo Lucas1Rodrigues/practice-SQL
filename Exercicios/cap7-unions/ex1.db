@@ -1,0 +1,10 @@
+/*Exercício 1 — UNION básico
+
+Liste os países presentes na tabela Customer e os países presentes na tabela Employee.
+
+Mostre apenas uma coluna chamada Country, sem países duplicados.
+
+Dica: dois SELECTs e UNION.*/
+select country from customer
+union
+select country from employee

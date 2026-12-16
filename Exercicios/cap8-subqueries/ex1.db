@@ -1,0 +1,14 @@
+/*Utilizando as tabelas Album e Track, quero que você retorne:
+- Album.Title
+- Uma coluna chamada quantidade_musicas, contendo a quantidade de músicas daquele álbum.
+Regras:
+- A consulta principal deve partir da tabela Album.
+- Use uma subquery dentro do SELECT.
+- Use COUNT(*) para contar as músicas.
+- Não use JOIN ainda.*/
+select album.Title,
+(
+    select count(*) from track
+    where album.AlbumId = track.AlbumId
+) as quantidade_musicas
+from album

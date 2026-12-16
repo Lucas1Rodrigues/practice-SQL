@@ -1,0 +1,11 @@
+/* Quero que você faça duas consultas:
+   1. A subquery deve buscar na tabela Track o AlbumId e a quantidade de músicas de cada álbum.
+   2. A consulta externa deve mostrar apenas os álbuns que possuem mais de 20 músicas */
+SELECT *
+  FROM (
+           SELECT albumid,
+                  count( * ) AS quantidade
+             FROM track
+            GROUP BY albumid
+       ) as resumo
+       where quantidade > 20

@@ -1,0 +1,11 @@
+/*Na tabela Track, liste os nomes das músicas que atendam a pelo menos uma destas condições:
+- UnitPrice maior que 1.
+- Milliseconds maior que 300000.
+Use UNION para não repetir músicas no resultado.*/
+select name from track
+where unitprice > 1
+
+union
+
+select name from track
+where milliseconds > 300000

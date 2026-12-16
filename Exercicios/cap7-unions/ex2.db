@@ -1,0 +1,10 @@
+/*Exercício 2 — UNION ALL
+
+Agora combine os primeiros nomes dos clientes (Customer.FirstName)
+com os primeiros nomes dos funcionários (Employee.FirstName), mantendo os nomes repetidos.*/
+
+select firstname from customer
+
+union all
+
+select firstname from employee
